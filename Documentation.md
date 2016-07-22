@@ -41,10 +41,43 @@ These are the available options for `reselect-options`
         // This function will call when an invalid value is detected
         
         if(invalidValue === 'Resolvable Value'){
-            return 'Resolved Value';
+            done('Resolved Value');
         }else{
-            return null;
+            done(null);
         }
     }
 }
+```
+
+# Reselect Choices Directive
+
+`reselect-choices` is a directive that handles the choices for `reselect`
+
+**Array of value**
+```html
+<reselect>
+    <div reselect-choices="scope.options"
+        options="item in array">
+        <span ng-bind="item"></span>
+    <div>
+</reselect>
+```
+
+**Array of object**
+```html
+<!-- model value is an object -->
+<reselect>
+    <div reselect-choices="scope.options"
+        options="item in objects">
+        <span ng-bind="item.firstName + item.lastName"></span>
+    <div>
+</reselect>
+
+<!-- model value is an id -->
+<reselect>
+    <div reselect-choices="scope.options"
+        options="item.id as item in objects">
+        <span ng-bind="item.firstName + item.lastName"></span>
+    <div>
+</reselect>
 ```
