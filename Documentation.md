@@ -30,7 +30,7 @@
 
 These are the available options for `reselect-options`
 
-| option | description | type | default |
+| attr| description | type | default |
 |---|---|---|---|
 | allowClear | Display a clear button if `true` | Boolean | false |
 | allowInvalid | If a function is defined, the function will be called when `reselect`'s model value gets changed to a value that does not exist in the choices. | Function | |
@@ -76,8 +76,27 @@ These are the available options for `reselect-options`
 <!-- model value is an id -->
 <reselect>
     <div reselect-choices="scope.options"
-        options="item.id as item in objects">
+        options="item.id as item in objects track by id">
         <span ng-bind="item.firstName + item.lastName"></span>
     <div>
 </reselect>
 ```
+
+**Remote Fetching**
+```html
+<reselect>
+    <div reselect-choices
+        remote="scope.remoteOptions"
+        options="item in $remote">
+        <span ng-bind="item.text"></span>
+    <div>
+</reselect>
+```
+
+### Attribute Options
+
+| attr | description | type | default |
+|---|---|---|---|
+| `reselect-choices` | Options object for `reselect-choices` | |
+| `options` | Angular expression for repeating choices | expression | |
+| `remote`  | Options to fetch choices from remote data | object | |
