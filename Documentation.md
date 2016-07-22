@@ -33,3 +33,18 @@ These are the available options for `reselect-options`
 | option | description | type | default |
 |---|---|---|---|
 | allowClear | Display a clear button if `true` | Boolean | false |
+| allowInvalid | If a function is defined, the function will be called when `reselect`'s model value gets changed to a value that does not exist in the choices. | Function | |
+**Allow invalid example**
+```js
+{
+    allowInvalid: function(invalidValue, done){
+        // This function will call when an invalid value is detected
+        
+        if(invalidValue === 'Resolvable Value'){
+            return 'Resolved Value';
+        }else{
+            return null;
+        }
+    }
+}
+```
