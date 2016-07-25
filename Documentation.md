@@ -97,6 +97,6 @@ These are the available options for `reselect-options`
 
 | attr | description | type | default |
 |---|---|---|---|
-| `reselect-choices` | Options object for `reselect-choices` | |
+| `reselect-choices` | Options object for `reselect-choices` | object |
 | `options` | Angular expression for repeating choices | expression | |
 | `remote`  | Options to fetch choices from remote data | object | |
