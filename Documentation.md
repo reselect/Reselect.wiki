@@ -21,6 +21,7 @@
 | option | description | type | default |
 |---|---|---|---|
 | `allow-clear` | Display a clear button if `true` | Boolean | false |
+| `placeholder` | Placeholder text when no value is selected | String | 'Please select an option' |
 | `reselect-options` | An object of reselect options | Object | {} |
 | `ng-disabled` | Disable Reselect if `true` | Boolean | false |
 | `ng-required` | Make Reselect required if `true` | Boolean | false |
