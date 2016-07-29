@@ -13,7 +13,7 @@
 `reselect` is the main directive
 
 ```html
-<reselect ng-model="scope.value" [attributes]></reselect>
+<reselect="scope.options" ng-model="scope.value" [attributes]></reselect>
 ```
 
 ### Attribute Options
