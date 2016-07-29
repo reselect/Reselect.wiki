@@ -29,7 +29,7 @@
 
 **Reselect Options**
 
-These are the available options for `reselect-options`
+These are the available options for `reselect="options"`
 
 | attr| description | type | default |
 |---|---|---|---|
